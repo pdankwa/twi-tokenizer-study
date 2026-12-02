@@ -1,0 +1,69 @@
+tokenizer,kind,algorithm,vocab_size,dialect,pieces_per_word,pct_whole,pct_4plus,pct_unk_words,ppw_open_vowel_words,ppw_other_words,pct_open_vowels_stranded,tokens_per_verse
+GPT-2 (English only),pretrained,byte-level BPE,50257,asante,2.967,32.038,33.505,0.0,4.933,1.761,100.0,64.114
+GPT-2 (English only),pretrained,byte-level BPE,50257,akuapem,2.656,35.434,27.36,0.0,4.807,1.861,100.0,57.604
+GPT-2 (English only),pretrained,byte-level BPE,50257,flores_asante,2.695,36.169,27.959,0.0,4.662,1.96,100.0,75.15
+GPT-2 (English only),pretrained,byte-level BPE,50257,flores_akuapem,2.589,36.914,24.748,0.0,4.595,1.779,100.0,69.637
+mBERT,pretrained,WordPiece,119547,asante,2.2,37.203,14.738,1.692,3.19,1.592,100.0,48.118
+mBERT,pretrained,WordPiece,119547,akuapem,2.075,40.033,10.711,1.085,3.134,1.683,100.0,45.277
+mBERT,pretrained,WordPiece,119547,flores_asante,1.927,47.395,9.423,8.372,3.001,1.525,100.0,54.281
+mBERT,pretrained,WordPiece,119547,flores_akuapem,2.031,40.595,10.211,1.386,3.026,1.629,100.0,55.061
+XLM-R,pretrained,Unigram,250002,asante,2.294,38.505,19.354,0.0,3.514,1.546,100.0,49.84
+XLM-R,pretrained,Unigram,250002,akuapem,2.126,41.969,13.874,0.0,3.444,1.638,100.0,46.147
+XLM-R,pretrained,Unigram,250002,flores_asante,2.156,40.129,15.19,0.0,3.32,1.72,100.0,60.299
+XLM-R,pretrained,Unigram,250002,flores_akuapem,2.108,40.893,14.147,0.0,3.286,1.632,100.0,56.913
+mT5,pretrained,Unigram,250100,asante,2.302,33.066,15.939,0.0,3.347,1.661,64.662,49.988
+mT5,pretrained,Unigram,250100,akuapem,2.123,37.439,11.273,0.0,3.214,1.72,56.37,46.072
+mT5,pretrained,Unigram,250100,flores_asante,2.196,34.087,13.1,0.0,3.089,1.862,58.031,61.109
+mT5,pretrained,Unigram,250100,flores_akuapem,2.113,35.389,10.965,0.0,3.011,1.75,51.13,56.902
+Gemma 2,pretrained,BPE,256000,asante,2.214,38.839,16.057,0.0,3.355,1.514,100.0,48.025
+Gemma 2,pretrained,BPE,256000,akuapem,2.064,42.732,11.605,0.0,3.323,1.599,100.0,44.765
+Gemma 2,pretrained,BPE,256000,flores_asante,2.11,43.19,13.484,0.0,3.157,1.718,100.0,59.735
+Gemma 2,pretrained,BPE,256000,flores_akuapem,1.976,44.496,10.044,0.0,3.064,1.537,100.0,54.285
+AfriBERTa,pretrained,Unigram,70006,asante,2.322,38.464,18.19,0.0,3.579,1.55,91.003,50.532
+AfriBERTa,pretrained,Unigram,70006,akuapem,2.139,42.565,13.737,0.0,3.524,1.627,87.737,46.537
+AfriBERTa,pretrained,Unigram,70006,flores_asante,2.227,39.497,15.54,0.0,3.421,1.78,95.95,62.929
+AfriBERTa,pretrained,Unigram,70006,flores_akuapem,2.178,40.084,15.08,0.0,3.396,1.686,94.805,59.588
+NLLB-200,pretrained,BPE,256204,asante,1.398,73.232,2.509,0.0,1.701,1.212,12.142,32.22
+NLLB-200,pretrained,BPE,256204,akuapem,1.31,78.429,1.673,0.0,1.489,1.243,7.396,30.177
+NLLB-200,pretrained,BPE,256204,flores_asante,1.45,70.437,3.384,0.158,1.642,1.379,11.611,42.178
+NLLB-200,pretrained,BPE,256204,flores_akuapem,1.35,76.064,1.962,0.275,1.497,1.291,6.183,37.794
+Akan BPE 1k,akan-trained,BPE,1000,asante,1.596,64.601,5.816,0.0,1.872,1.426,12.778,36.279
+Akan BPE 1k,akan-trained,BPE,1000,akuapem,1.583,65.446,5.81,0.0,1.758,1.518,12.296,35.719
+Akan BPE 1k,akan-trained,BPE,1000,flores_asante,1.985,55.154,13.827,11.312,1.985,1.986,15.041,56.998
+Akan BPE 1k,akan-trained,BPE,1000,flores_akuapem,1.894,58.403,11.948,3.391,1.794,1.935,11.78,52.581
+Akan Unigram 1k,akan-trained,Unigram,1000,asante,1.634,66.09,7.672,0.0,1.903,1.468,15.246,36.504
+Akan Unigram 1k,akan-trained,Unigram,1000,akuapem,1.623,66.91,7.552,0.0,1.785,1.564,13.155,35.997
+Akan Unigram 1k,akan-trained,Unigram,1000,flores_asante,2.08,56.132,16.168,0.0,1.974,2.119,14.904,58.991
+Akan Unigram 1k,akan-trained,Unigram,1000,flores_akuapem,1.969,60.733,13.884,0.0,1.807,2.034,11.769,54.258
+Akan BPE 2k,akan-trained,BPE,2000,asante,1.389,74.496,3.076,0.0,1.573,1.276,7.024,32.045
+Akan BPE 2k,akan-trained,BPE,2000,akuapem,1.38,75.156,3.005,0.0,1.489,1.34,6.227,31.583
+Akan BPE 2k,akan-trained,BPE,2000,flores_asante,1.816,62.366,11.783,11.312,1.713,1.855,8.203,52.581
+Akan BPE 2k,akan-trained,BPE,2000,flores_akuapem,1.712,66.485,9.789,3.391,1.564,1.772,6.249,47.955
+Akan Unigram 2k,akan-trained,Unigram,2000,asante,1.435,74.522,4.57,0.0,1.637,1.311,10.764,32.461
+Akan Unigram 2k,akan-trained,Unigram,2000,akuapem,1.416,75.732,4.311,0.0,1.529,1.374,7.839,31.792
+Akan Unigram 2k,akan-trained,Unigram,2000,flores_asante,1.943,61.474,14.042,0.0,1.787,2.001,10.303,55.41
+Akan Unigram 2k,akan-trained,Unigram,2000,flores_akuapem,1.829,65.827,11.879,0.0,1.645,1.903,7.759,50.674
+Akan BPE 4k,akan-trained,BPE,4000,asante,1.236,83.304,1.44,0.0,1.348,1.167,4.062,28.918
+Akan BPE 4k,akan-trained,BPE,4000,akuapem,1.226,83.987,1.43,0.0,1.28,1.206,3.044,28.442
+Akan BPE 4k,akan-trained,BPE,4000,flores_asante,1.705,67.144,10.096,11.312,1.566,1.757,5.415,49.645
+Akan BPE 4k,akan-trained,BPE,4000,flores_akuapem,1.593,72.399,8.403,3.391,1.427,1.66,4.064,44.878
+Akan Unigram 4k,akan-trained,Unigram,4000,asante,1.29,81.181,2.418,0.0,1.414,1.214,7.115,29.502
+Akan Unigram 4k,akan-trained,Unigram,4000,akuapem,1.275,82.222,2.331,0.0,1.345,1.249,5.654,28.912
+Akan Unigram 4k,akan-trained,Unigram,4000,flores_asante,1.828,65.92,12.295,0.0,1.644,1.896,7.733,52.403
+Akan Unigram 4k,akan-trained,Unigram,4000,flores_akuapem,1.706,70.94,10.35,0.0,1.506,1.787,6.064,47.538
+Akan BPE 8k,akan-trained,BPE,8000,asante,1.138,89.933,0.821,0.0,1.196,1.103,1.885,26.927
+Akan BPE 8k,akan-trained,BPE,8000,akuapem,1.131,90.538,0.826,0.0,1.161,1.12,1.417,26.505
+Akan BPE 8k,akan-trained,BPE,8000,flores_asante,1.629,70.852,9.204,11.312,1.463,1.692,4.429,47.415
+Akan BPE 8k,akan-trained,BPE,8000,flores_akuapem,1.511,76.842,7.617,3.391,1.326,1.586,2.858,42.57
+Akan Unigram 8k,akan-trained,Unigram,8000,asante,1.202,85.776,1.285,0.0,1.286,1.15,5.345,27.703
+Akan Unigram 8k,akan-trained,Unigram,8000,akuapem,1.191,86.517,1.228,0.0,1.25,1.169,4.662,27.202
+Akan Unigram 8k,akan-trained,Unigram,8000,flores_asante,1.732,69.15,10.943,0.0,1.54,1.804,7.366,49.795
+Akan Unigram 8k,akan-trained,Unigram,8000,flores_akuapem,1.607,74.613,9.084,0.0,1.413,1.686,5.488,44.89
+Akan BPE 16k,akan-trained,BPE,16000,asante,1.076,94.489,0.477,0.0,1.103,1.058,0.85,25.631
+Akan BPE 16k,akan-trained,BPE,16000,akuapem,1.072,94.799,0.497,0.0,1.088,1.066,0.773,25.277
+Akan BPE 16k,akan-trained,BPE,16000,flores_asante,1.573,73.682,8.489,11.312,1.378,1.646,3.167,45.875
+Akan BPE 16k,akan-trained,BPE,16000,flores_akuapem,1.454,79.943,6.998,3.391,1.252,1.535,1.902,41.042
+Akan Unigram 16k,akan-trained,Unigram,16000,asante,1.152,88.146,0.51,0.0,1.216,1.112,3.913,26.656
+Akan Unigram 16k,akan-trained,Unigram,16000,akuapem,1.144,88.785,0.522,0.0,1.189,1.128,3.569,26.233
+Akan Unigram 16k,akan-trained,Unigram,16000,flores_asante,1.621,71.111,8.839,0.0,1.439,1.689,5.53,46.821
+Akan Unigram 16k,akan-trained,Unigram,16000,flores_akuapem,1.51,76.966,7.37,0.0,1.333,1.582,3.488,42.289
